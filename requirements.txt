@@ -1,0 +1,10 @@
+anthropic>=0.20.0
+python-dotenv>=1.0.0
+
+# 可选：用于读取不同格式的文档
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+
+# 可选：用于导出测试用例为 Excel/CSV
+pandas>=2.0.0
